@@ -29,6 +29,8 @@ export interface PortfolioWork {
 }
 
 export const portfolioWorks: PortfolioWork[] = [
+  { id: 'self-control', title: 'Self Control', image: '/images/portfolio/Self Control.png', imageWeb: '/images/portfolio/web/self-control.webp', thumb: '/images/portfolio-thumbs/self-control.webp', date: '2026-12-02' },
+  { id: '嫉妒', title: '嫉妒', image: '/images/portfolio/嫉妒.png', imageWeb: '/images/portfolio/web/嫉妒.webp', thumb: '/images/portfolio-thumbs/嫉妒.webp', date: '2026-11-13' },
   { id: 'carmen', title: 'Carmen', image: '/images/portfolio/carmen.png', imageWeb: '/images/portfolio/web/carmen.webp', thumb: '/images/portfolio-thumbs/carmen.webp', date: '2026-11-01' },
   { id: 'should', title: '應該', image: '/images/portfolio/應該.png', imageWeb: '/images/portfolio/web/should.webp', thumb: '/images/portfolio-thumbs/should.webp', date: '2026-10-11' },
   { id: 'i-dont-dare-to-be-happy', title: '我連快樂都不敢了', image: '/images/portfolio/我連快樂都不敢了.png', imageWeb: '/images/portfolio/web/i-dont-dare-to-be-happy.webp', thumb: '/images/portfolio-thumbs/i-dont-dare-to-be-happy.webp', date: '2026-10-08' },
