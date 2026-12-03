@@ -1,0 +1,8 @@
+== 线上验收 https://oceanfolio.vercel.app  proxy=http://127.0.0.1:7890  2026-12-03T02:39:06.688Z ==
+第1轮 首页=200 chunks=8 命中chunk=1
+命中 chunk: /_next/static/chunks/384-a8982875368a20d0.js
+资源 web/self-control.webp -> 200 (230688 B)
+资源 web/嫉妒.webp -> 200 (142132 B)
+资源 thumbs/self-control.webp -> 200 (8264 B)
+资源 thumbs/嫉妒.webp -> 200 (9416 B)
+结论: pass=true（chunk 命中=true，4 个资源 200=true，轮次=1）

@@ -7,6 +7,9 @@ const path = require('node:path');
 
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const BASE = process.argv[2] || 'http://127.0.0.1:3000';
+// 线上验收时传 suffix（如 live）避免覆盖本地截图；VERIFY_PROXY 用于 vercel.app 直连受限的情况
+const SUFFIX = process.argv[3] ? `_${process.argv[3]}` : '';
+const PROXY = process.env.VERIFY_PROXY || '';
 const OUT = __dirname;
 const profile = path.join(os.tmpdir(), `pom-new-${Date.now()}`);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -157,7 +160,9 @@ async function goto(cdp, url) {
 async function main() {
   const chrome = spawn(CHROME, [
     '--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`,
-    '--no-first-run', '--no-default-browser-check', '--disable-gpu', '--no-sandbox', '--hide-scrollbars', 'about:blank',
+    '--no-first-run', '--no-default-browser-check', '--disable-gpu', '--no-sandbox', '--hide-scrollbars',
+    ...(PROXY ? [`--proxy-server=${PROXY}`] : []),
+    'about:blank',
   ], { stdio: ['ignore', 'ignore', 'pipe'] });
 
   const browserWs = await waitForDebugUrl(chrome);
@@ -188,19 +193,19 @@ async function main() {
   await evaluate(cdp, hoverWorksH2Expr);
   await sleep(2600);
   out.desktopOverview = await evaluate(cdp, stateExpr);
-  out.desktopOverviewShot = await shot(cdp, 'verify_20261203_overview_desktop.png');
+  out.desktopOverviewShot = await shot(cdp, `verify_20261203_overview_desktop${SUFFIX}.png`);
 
   // 2) 单图：Self Control
   out.hoverSelfControl = await evaluate(cdp, liEventsExpr('Self Control', ['mouseover', 'mouseenter', 'mousemove']));
   await sleep(2200);
   out.desktopSingle = await evaluate(cdp, stateExpr);
-  out.desktopSingleShot = await shot(cdp, 'verify_20261203_single_selfcontrol_desktop.png');
+  out.desktopSingleShot = await shot(cdp, `verify_20261203_single_selfcontrol_desktop${SUFFIX}.png`);
 
   // 3) 大图浮层：嫉妒
   out.clickJealousy = await evaluate(cdp, liEventsExpr('嫉妒', ['click']));
   await sleep(2200);
   out.desktopOverlay = await evaluate(cdp, stateExpr);
-  out.desktopOverlayShot = await shot(cdp, 'verify_20261203_overlay_jealousy_desktop.png');
+  out.desktopOverlayShot = await shot(cdp, `verify_20261203_overlay_jealousy_desktop${SUFFIX}.png`);
   await cdp.send('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27 });
   await cdp.send('Input.dispatchKeyEvent', { type: 'keyUp', key: 'Escape', code: 'Escape', windowsVirtualKeyCode: 27 });
   await sleep(600);
@@ -212,11 +217,11 @@ async function main() {
   await evaluate(cdp, hoverWorksH2Expr);
   await sleep(2600);
   out.narrowOverview = await evaluate(cdp, stateExpr);
-  out.narrowOverviewShot = await shot(cdp, 'verify_20261203_overview_narrow.png');
+  out.narrowOverviewShot = await shot(cdp, `verify_20261203_overview_narrow${SUFFIX}.png`);
   out.hoverSelfControlNarrow = await evaluate(cdp, liEventsExpr('Self Control', ['mouseover', 'mouseenter', 'mousemove']));
   await sleep(2200);
   out.narrowSingle = await evaluate(cdp, stateExpr);
-  out.narrowSingleShot = await shot(cdp, 'verify_20261203_single_narrow.png');
+  out.narrowSingleShot = await shot(cdp, `verify_20261203_single_narrow${SUFFIX}.png`);
 
   const n = out.narrowOverview;
   const fits = n.panelRect && n.frameRect &&
@@ -260,7 +265,7 @@ async function main() {
     detail: out,
   };
   console.log(JSON.stringify(report, null, 2));
-  fs.writeFileSync(path.join(OUT, 'verify_20261203_report.json'), JSON.stringify(report, null, 2));
+  fs.writeFileSync(path.join(OUT, `verify_20261203_report${SUFFIX}.json`), JSON.stringify(report, null, 2));
 
   cdp.close();
   chrome.kill();

@@ -1,0 +1,22 @@
+{
+  "base": "https://oceanfolio.vercel.app",
+  "proxy": "http://127.0.0.1:7890",
+  "pass": true,
+  "rounds": 1,
+  "matched": [
+    {
+      "chunk": "/_next/static/chunks/384-a8982875368a20d0.js",
+      "hits": [
+        "self-control",
+        "Self Control",
+        "嫉妒"
+      ]
+    }
+  ],
+  "codes": {
+    "web/self-control.webp": "200",
+    "web/嫉妒.webp": "200",
+    "thumbs/self-control.webp": "200",
+    "thumbs/嫉妒.webp": "200"
+  }
+}

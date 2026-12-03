@@ -65,6 +65,26 @@ node portfolio-update_20261203_v1/verify-new-works.cjs
 
 DriftWall 整体偏暗与历史基线（`scripts/shrink36_overview_desktop.png`）一致，非本次改动引入。
 
-## 待办
+## 上线（2026-12-03）
 
-- commit + push（Vercel 自动部署）——需用户确认后执行。
+1. commit `1250399`（feat: 接入 Self Control / 嫉妒，注册表 39→41）→ `git push origin master`，Vercel 自动部署。
+2. 线上验收（本机直连 `vercel.app` 被 DNS 污染，全部走 `-x http://127.0.0.1:7890`）：
+
+```powershell
+node portfolio-update_20261203_v1/verify-deploy-20261203.cjs
+# 首页 200，chunk /_next/static/chunks/384-a8982875368a20d0.js 命中 self-control/Self Control/嫉妒
+# web/self-control.webp 200 230688B；web/嫉妒.webp 200 142132B
+# thumbs/self-control.webp 200 8264B；thumbs/嫉妒.webp 200 9416B  → pass=true
+```
+
+3. 线上真机复跑同一套交互断言（`VERIFY_PROXY=http://127.0.0.1:7890 node verify-new-works.cjs https://oceanfolio.vercel.app live`）：
+   `pass=true`，13 项全绿，works 行前 10 条首两行为 Self Control / 嫉妒，浮层取 `web/嫉妒.webp`，控制台 0 错误、0 个 4xx。
+   截图 `*_live.png`，结果 `verify_20261203_report_live.json`。
+
+> `verify-deploy-20261203.ps1` 已废弃：本机 PowerShell 执行策略禁止运行 .ps1，改用同名 `.cjs`（内部起 `curl.exe` 走代理）。
+
+## 备注
+
+- 旧版 `jealousy` id 已按用户要求改为中文 `嫉妒`（与 `一夜情` 同惯例），`web/`、`portfolio-thumbs/` 下两处衍生图同步改名。
+- 截图文件名里的 `jealousy` 只是历史快照名，未回改，避免与已生成的 report 引用不一致。
+
