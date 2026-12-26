@@ -29,6 +29,7 @@ export interface PortfolioWork {
 }
 
 export const portfolioWorks: PortfolioWork[] = [
+  { id: 'water-sprite', title: '水妖', image: '/images/portfolio/水妖.png', imageWeb: '/images/portfolio/web/water-sprite.webp', thumb: '/images/portfolio-thumbs/water-sprite.webp', date: '2026-12-26' },
   { id: 'self-control', title: 'Self Control', image: '/images/portfolio/Self Control.png', imageWeb: '/images/portfolio/web/self-control.webp', thumb: '/images/portfolio-thumbs/self-control.webp', date: '2026-12-02' },
   { id: '嫉妒', title: '嫉妒', image: '/images/portfolio/嫉妒.png', imageWeb: '/images/portfolio/web/嫉妒.webp', thumb: '/images/portfolio-thumbs/嫉妒.webp', date: '2026-11-13' },
   { id: 'carmen', title: 'Carmen', image: '/images/portfolio/carmen.png', imageWeb: '/images/portfolio/web/carmen.webp', thumb: '/images/portfolio-thumbs/carmen.webp', date: '2026-11-01' },

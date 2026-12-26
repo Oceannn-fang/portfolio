@@ -1,4 +1,4 @@
-﻿import { Gk3Clone } from "@/components/Gk3Clone";
+import { Gk3Clone } from "@/components/Gk3Clone";
 import { FontPicker } from "@/components/FontPicker";
 
 export default function Page() {

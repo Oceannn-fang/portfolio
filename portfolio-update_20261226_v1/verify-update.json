@@ -1,0 +1,400 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "completedAt": "2026-12-26T06:36:55.892Z",
+  "results": [
+    {
+      "name": "作品行首条是「水妖」",
+      "ok": true,
+      "detail": "[\"水妖\",\"Self Control\",\"嫉妒\",\"Carmen\"]"
+    },
+    {
+      "name": "作品行第二条是「Self Control」",
+      "ok": true,
+      "detail": "Self Control"
+    },
+    {
+      "name": "作品行第三条是「嫉妒」",
+      "ok": true,
+      "detail": "嫉妒"
+    },
+    {
+      "name": "viewer 打开（总览）",
+      "ok": true,
+      "detail": "tiles=126"
+    },
+    {
+      "name": "tile = 42 × 整数（循环复制）",
+      "ok": true,
+      "detail": "126"
+    },
+    {
+      "name": "总览缩略图无 404",
+      "ok": true,
+      "detail": "loaded=46 broken=0"
+    },
+    {
+      "name": "「水妖」缩略图在漂移墙中加载成功",
+      "ok": true,
+      "detail": "{\"found\":true,\"loaded\":true,\"w\":240,\"h\":428,\"src\":\"http://127.0.0.1:3100/images/portfolio-thumbs/water-sprite.webp\"}"
+    },
+    {
+      "name": "「Self Control」缩略图在漂移墙中加载成功",
+      "ok": true,
+      "detail": "{\"found\":true,\"loaded\":true,\"w\":240,\"h\":428,\"src\":\"http://127.0.0.1:3100/images/portfolio-thumbs/self-control.webp\"}"
+    },
+    {
+      "name": "单图模式加载 water-sprite.webp",
+      "ok": true,
+      "detail": "{\"src\":\"http://127.0.0.1:3100/images/portfolio/web/water-sprite.webp\",\"loaded\":true,\"w\":1080,\"h\":1920}"
+    },
+    {
+      "name": "水妖单图尺寸 1080×1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "TiltedCard 浮层打开且加载 water-sprite.webp",
+      "ok": true,
+      "detail": "{\"present\":true,\"img\":{\"src\":\"http://127.0.0.1:3100/images/portfolio/web/water-sprite.webp\",\"loaded\":true,\"w\":1080,\"h\":1920}}"
+    },
+    {
+      "name": "单图模式加载 self-control.webp",
+      "ok": true,
+      "detail": "{\"src\":\"http://127.0.0.1:3100/images/portfolio/web/self-control.webp\",\"loaded\":true,\"w\":1080,\"h\":1920}"
+    },
+    {
+      "name": "Self Control 单图尺寸 1080×1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "TiltedCard 浮层加载 self-control.webp",
+      "ok": true,
+      "detail": "{\"present\":true,\"img\":{\"src\":\"http://127.0.0.1:3100/images/portfolio/web/self-control.webp\",\"loaded\":true,\"w\":1080,\"h\":1920}}"
+    },
+    {
+      "name": "窄屏总览 tile = 42 × 整数",
+      "ok": true,
+      "detail": "126"
+    },
+    {
+      "name": "窄屏两件新作缩略图加载",
+      "ok": true,
+      "detail": "water=true self=true"
+    },
+    {
+      "name": "窄屏单图加载 water-sprite.webp",
+      "ok": true,
+      "detail": "{\"src\":\"http://127.0.0.1:3100/images/portfolio/web/water-sprite.webp\",\"loaded\":true,\"w\":1080,\"h\":1920}"
+    },
+    {
+      "name": "控制台无 error",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "overview": {
+    "panel": true,
+    "tiles": 126,
+    "thumbsLoaded": 46,
+    "thumbsBroken": 0,
+    "waterThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/water-sprite.webp"
+    },
+    "selfThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/self-control.webp"
+    },
+    "single": null,
+    "overlay": {
+      "present": false
+    },
+    "listTitles": [
+      "水妖",
+      "Self Control",
+      "嫉妒",
+      "Carmen",
+      "應該",
+      "我連快樂都不敢了",
+      "Life & Space",
+      "There’s Something Here for Us Both",
+      "Wish it Was Easy",
+      "I Did This, I Did That"
+    ]
+  },
+  "singleWater": {
+    "panel": true,
+    "tiles": 126,
+    "thumbsLoaded": 46,
+    "thumbsBroken": 0,
+    "waterThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/water-sprite.webp"
+    },
+    "selfThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/self-control.webp"
+    },
+    "single": {
+      "src": "http://127.0.0.1:3100/images/portfolio/web/water-sprite.webp",
+      "loaded": true,
+      "w": 1080,
+      "h": 1920
+    },
+    "overlay": {
+      "present": false
+    },
+    "listTitles": [
+      "水妖",
+      "Self Control",
+      "嫉妒",
+      "Carmen",
+      "應該",
+      "我連快樂都不敢了",
+      "Life & Space",
+      "There’s Something Here for Us Both",
+      "Wish it Was Easy",
+      "I Did This, I Did That"
+    ]
+  },
+  "overlayWater": {
+    "panel": true,
+    "tiles": 126,
+    "thumbsLoaded": 46,
+    "thumbsBroken": 0,
+    "waterThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/water-sprite.webp"
+    },
+    "selfThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/self-control.webp"
+    },
+    "single": {
+      "src": "http://127.0.0.1:3100/images/portfolio/web/water-sprite.webp",
+      "loaded": true,
+      "w": 1080,
+      "h": 1920
+    },
+    "overlay": {
+      "present": true,
+      "img": {
+        "src": "http://127.0.0.1:3100/images/portfolio/web/water-sprite.webp",
+        "loaded": true,
+        "w": 1080,
+        "h": 1920
+      }
+    },
+    "listTitles": [
+      "水妖",
+      "Self Control",
+      "嫉妒",
+      "Carmen",
+      "應該",
+      "我連快樂都不敢了",
+      "Life & Space",
+      "There’s Something Here for Us Both",
+      "Wish it Was Easy",
+      "I Did This, I Did That"
+    ]
+  },
+  "singleSelf": {
+    "panel": true,
+    "tiles": 126,
+    "thumbsLoaded": 46,
+    "thumbsBroken": 0,
+    "waterThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/water-sprite.webp"
+    },
+    "selfThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/self-control.webp"
+    },
+    "single": {
+      "src": "http://127.0.0.1:3100/images/portfolio/web/self-control.webp",
+      "loaded": true,
+      "w": 1080,
+      "h": 1920
+    },
+    "overlay": {
+      "present": false
+    },
+    "listTitles": [
+      "水妖",
+      "Self Control",
+      "嫉妒",
+      "Carmen",
+      "應該",
+      "我連快樂都不敢了",
+      "Life & Space",
+      "There’s Something Here for Us Both",
+      "Wish it Was Easy",
+      "I Did This, I Did That"
+    ]
+  },
+  "overlaySelf": {
+    "panel": true,
+    "tiles": 126,
+    "thumbsLoaded": 46,
+    "thumbsBroken": 0,
+    "waterThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/water-sprite.webp"
+    },
+    "selfThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/self-control.webp"
+    },
+    "single": {
+      "src": "http://127.0.0.1:3100/images/portfolio/web/self-control.webp",
+      "loaded": true,
+      "w": 1080,
+      "h": 1920
+    },
+    "overlay": {
+      "present": true,
+      "img": {
+        "src": "http://127.0.0.1:3100/images/portfolio/web/self-control.webp",
+        "loaded": true,
+        "w": 1080,
+        "h": 1920
+      }
+    },
+    "listTitles": [
+      "水妖",
+      "Self Control",
+      "嫉妒",
+      "Carmen",
+      "應該",
+      "我連快樂都不敢了",
+      "Life & Space",
+      "There’s Something Here for Us Both",
+      "Wish it Was Easy",
+      "I Did This, I Did That"
+    ]
+  },
+  "narrowOverview": {
+    "panel": true,
+    "tiles": 126,
+    "thumbsLoaded": 46,
+    "thumbsBroken": 0,
+    "waterThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/water-sprite.webp"
+    },
+    "selfThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/self-control.webp"
+    },
+    "single": null,
+    "overlay": {
+      "present": false
+    },
+    "listTitles": [
+      "水妖",
+      "Self Control",
+      "嫉妒",
+      "Carmen",
+      "應該",
+      "我連快樂都不敢了",
+      "Life & Space",
+      "There’s Something Here for Us Both",
+      "Wish it Was Easy",
+      "I Did This, I Did That"
+    ]
+  },
+  "narrowSingle": {
+    "panel": true,
+    "tiles": 126,
+    "thumbsLoaded": 46,
+    "thumbsBroken": 0,
+    "waterThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/water-sprite.webp"
+    },
+    "selfThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/self-control.webp"
+    },
+    "single": {
+      "src": "http://127.0.0.1:3100/images/portfolio/web/water-sprite.webp",
+      "loaded": true,
+      "w": 1080,
+      "h": 1920
+    },
+    "overlay": {
+      "present": false
+    },
+    "listTitles": [
+      "水妖",
+      "Self Control",
+      "嫉妒",
+      "Carmen",
+      "應該",
+      "我連快樂都不敢了",
+      "Life & Space",
+      "There’s Something Here for Us Both",
+      "Wish it Was Easy",
+      "I Did This, I Did That"
+    ]
+  },
+  "frameGeo": {
+    "panel": {
+      "t": 185,
+      "l": 558,
+      "w": 287,
+      "h": 630
+    },
+    "frame": {
+      "t": 150,
+      "l": 543,
+      "w": 318,
+      "h": 700
+    },
+    "after": "url(\"http://127.0.0.1:3100/gk3-assets/img/phone-frame-2.png\")"
+  }
+}

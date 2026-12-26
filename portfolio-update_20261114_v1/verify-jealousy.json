@@ -1,0 +1,111 @@
+{
+  "base": "http://127.0.0.1:3100",
+  "results": [
+    {
+      "name": "作品行首条是「嫉妒」",
+      "ok": true,
+      "detail": "\"嫉妒\""
+    },
+    {
+      "name": "viewer 打开（总览）",
+      "ok": true,
+      "detail": "tiles=120"
+    },
+    {
+      "name": "tile = 作品数×3（120）",
+      "ok": true,
+      "detail": "120"
+    },
+    {
+      "name": "缩略图无 404（broken=0）",
+      "ok": true,
+      "detail": "loaded=38 broken=0"
+    },
+    {
+      "name": "嫉妒缩略图在漂移墙中加载成功",
+      "ok": true,
+      "detail": "{\"found\":true,\"loaded\":true,\"w\":240,\"h\":428,\"src\":\"http://127.0.0.1:3100/images/portfolio-thumbs/jealousy.webp\"}"
+    },
+    {
+      "name": "单图模式加载 嫉妒.webp",
+      "ok": true,
+      "detail": "{\"src\":\"http://127.0.0.1:3100/images/portfolio/web/jealousy.webp\",\"loaded\":true,\"w\":1080,\"h\":1920}"
+    },
+    {
+      "name": "单图尺寸 1080x1920",
+      "ok": true,
+      "detail": "1080x1920"
+    },
+    {
+      "name": "窄屏总览 tile = 120",
+      "ok": true,
+      "detail": "120"
+    },
+    {
+      "name": "窄屏嫉妒缩略图加载",
+      "ok": true,
+      "detail": "{\"found\":true,\"loaded\":true,\"w\":240,\"h\":428,\"src\":\"http://127.0.0.1:3100/images/portfolio-thumbs/jealousy.webp\"}"
+    },
+    {
+      "name": "控制台无 error",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "overview": {
+    "panel": true,
+    "tiles": 120,
+    "thumbsLoaded": 38,
+    "thumbsBroken": 0,
+    "jealousyThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/jealousy.webp"
+    },
+    "single": null,
+    "overlayImg": null,
+    "firstListTitle": "recently played",
+    "listCount": 16
+  },
+  "singleState": {
+    "panel": true,
+    "tiles": 120,
+    "thumbsLoaded": 38,
+    "thumbsBroken": 0,
+    "jealousyThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/jealousy.webp"
+    },
+    "single": {
+      "src": "http://127.0.0.1:3100/images/portfolio/web/jealousy.webp",
+      "loaded": true,
+      "w": 1080,
+      "h": 1920
+    },
+    "overlayImg": null,
+    "firstListTitle": "recently played",
+    "listCount": 16
+  },
+  "narrow": {
+    "panel": true,
+    "tiles": 120,
+    "thumbsLoaded": 39,
+    "thumbsBroken": 0,
+    "jealousyThumb": {
+      "found": true,
+      "loaded": true,
+      "w": 240,
+      "h": 428,
+      "src": "http://127.0.0.1:3100/images/portfolio-thumbs/jealousy.webp"
+    },
+    "single": null,
+    "overlayImg": null,
+    "firstListTitle": "recently played",
+    "listCount": 16
+  }
+}
